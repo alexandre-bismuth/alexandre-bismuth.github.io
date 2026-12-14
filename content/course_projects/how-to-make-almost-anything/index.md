@@ -1,6 +1,6 @@
 ---
 title: "MIT class: How To Make (Almost) Anything"
-date: 2026-09-01
+date: 2026-12-14
 tags: []
 categories: ["Hardware"]
 author: "Alexandre Bismuth"
